@@ -1,103 +1,114 @@
-## Hi there 👋
-<H1>
-Shri Narayan Pandey
-  
-</H1>
+<h1 align="center">Shri Narayan Pandey</h1>
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=ShriNarayanPandey01&show_icons=true&theme=radical)
-# Shree Narayan Pandey - Resume
+<p align="center">
+  <strong>Software Engineer | Backend Engineering · Distributed Systems · Agentic AI</strong>
+</p>
 
-## Contact Information
-- **Phone**: 9045893362
-- **Email**: captionharsh@gmail.com
-- **LinkedIn**: [linkedin.com/in/shrinarayanpandey01](https://linkedin.com/in/shrinarayanpandey01)
-- **GitHub**: [github.com/ShriNarayanPandey01](https://github.com/ShriNarayanPandey01)
+<p align="center">
+  <a href="https://www.linkedin.com/in/shrinarayanpandey01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ShriNarayanPandey01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://shrinarayanpandey01.github.io"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://leetcode.com/u/Shri_Narayan_Pandey/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://www.codechef.com/users/captionharsh"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
+  <a href="mailto:shrinarayanp03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## Education
-**Bachelor of Technology in Computer Science Engineering**  
-*Dr A.P.J. Abdul Kalam Technical University, Pranveer Singh Institute of Technology Kanpur*  
-*Graduating July 2025*  
-*Specialization: Artificial Intelligence and Machine Learning*  
-*GPA: 7.5*
+<p align="center">📍 Bengaluru, India</p>
 
-## Technical Skills
-- **Languages**: Java, Python, HTML, CSS, Javascript, SQL
-- **Libraries/Frameworks**: Django, RESTful API, Node.js, React.js ,Express
-- **Tools/Platforms**: Git, GitHub, Postman , Jupyter notebook
-- **Machien Learning Tool**: Scikit-learn, Tensorflow, Pytorch, Numpy, pandas, matplot, LangChain , LLM
-- **Databases**: MySQL, MongoDb
-- **Subjects**: Operating System, Data Structures, Algorithms, Database Management System, Computer Networ
+---
 
-## Experience
+## 👋 Professional Summary
 
-###  Infosys Springboard Internship 5.0 (Artificial Intelligence and Machine learning)
-*October 2024 - December 2024
-- Currently enrolled in Infosys Springboard internshipe program where i am currently working on a project under the guidance of Industry Expert
-- I am working on a project MRI Based Breast Cancer detection using CNN
+Software Engineer at **HashedIn by Deloitte** with **1+ year full-time plus 8 months of internships** building scalable backend services, distributed systems, and **Agentic AI / RAG pipelines** in Python, Java, LangChain, LangGraph, and Google ADK.
 
-## Academic Projects
+- Built an **Agentic AI workflow platform** that reduced QA turnaround time by **~75%** (from 30 days to 7 days) for enterprise engineering teams.
+- Strong problem solver: **CodeChef 1750+ rating**, **800+ DSA problems** solved on LeetCode and CodeChef, ranked **88 of 50,000+ teams** in Amazon ML Challenge 2024.
 
-### Crop Expert
-*March 2023 - May 2023*
-- Developed a React website to assist farmers in increasing crop yield using modern technology.
-- Utilized Firebase for authentication and database management, ensuring secure user access and efficient data handling.
-- Integrated a machine learning model to recommend crops based on NPK content, land area, temperature, and humidity, with data captured via NPK, Humidity, Moisture sensors and sent to Firebase using an Arduino board.
-- Implemented an image classification ResNet model to diagnose crop diseases from images posted by farmers.
+---
 
-### BlogSpot
-*November 2023 - January 2024*
-- Developed a React-based website that allows users to post and view various articles.
-- Implemented state management using React Redux Store and handled client-side routing with React Router.
-- Designed the application using Tailwind CSS to ensure a modern and responsive design.
-- Handled form submissions with validation using React Hook Form.
-- Integrated Appwrite for database management and secure user authentication, providing real-time updates and seamless user interactions.
+## 🛠️ Technical Skills
 
-### YorFit
-*January 2024 - Present*
-- Developing a full stack e-commerce website for Best Fit clothes using Vite.js, Node.js, and Express.js, providing a seamless online shopping experience.
-- Managed database operations using MongoDB, ensuring efficient data storage and retrieval.
-- Implementing machine learning models (3D CNN) using TensorFlow to suggest the best fitting clothing size based on customer 360 view video recordings.
-- Integrated FastAPI for backend services and machine learning model interactions, ensuring smooth communication between front-end and back-end.
-  
-### Travel-Assistant Chat Bot using Langchain
-*August 2024 - October 2024*
-- Developed a multimodal travel assistant chatbot to support travel planning, personalized tips, and bookings,
-  enhancing users’ travel experiences.
-- Integrated real-time hotel and flight search and booking functionality, with tailored recommendations delivered in
-  under 2 seconds.
-- Achieved a 95% query success rate for accuracy and relevance in response
-- Integrated FastAPI for backend services and machine learning model interactions, ensuring smooth communication between front-end and back-end.
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python, Java, C++, Rust, SQL, TypeScript, JavaScript, Bash |
+| **AI & Agents** | Agentic AI, RAG, LangGraph, LangChain, Google ADK, LLM Tool-Calling, Vector Search, Embeddings |
+| **Backend & Systems** | FastAPI, Spring Boot, REST APIs, Microservices, Distributed Systems, Event-Driven Architecture, Concurrency |
+| **Databases & Queues** | PostgreSQL, pgvector, MySQL, Redis, Kafka, RabbitMQ, MinIO |
+| **Cloud & Tools** | Azure, GCP, Docker, Linux, CI/CD, Multi-Tenancy |
+| **AI Dev Tools** | Claude Code, Cursor, GitHub Copilot |
 
-## Achievements
-- Solved 500+ problems on LeetCode.
-- Achieved 5-star rating in problem-solving on Hackerrank.
-- 88th Rank in Amazon ML Challenge 2024 among 50,000+ teams
-- 1700+ rating in LeetCode contests
+---
 
-## Certificates
-- **Introduction to Web Development with HTML, CSS, JavaScript** (IBM) - COURSERA
-- **Frontend Development with React** (IBM) - COURSERA
-- **Backend Development with Node** (IBM) - COURSERA
-- **Introduction to Cloud Computing** (IBM) - COURSERA
-- **Complete Machine Learning and Data Science Bootcamp 2023**
+## 💼 Work Experience
 
-## Contact Information
-For any inquiries, please reach out via:
-- **Email**: captionharsh@gmail.com
-- **LinkedIn**: [linkedin.com/in/shrinarayanpandey01](https://linkedin.com/in/shrinarayanpandey01)
-- **GitHub**: [github.com/ShriNarayanPandey01](https://github.com/ShriNarayanPandey01)
-- **Leetcode**: [[github.com/ShriNarayanPandey01]](https://leetcode.com/u/Shri_Narayan_Pandey/)
-<!--
-**ShriNarayanPandey01/ShriNarayanPandey01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer — HashedIn by Deloitte
+*Bengaluru, India · Dec 2025 – Present*
 
-Here are some ideas to get you started:
+- Built a production **Agentic AI workflow platform** with multi-step tool-calling agents in Python, FastAPI, and Google ADK, cutting manual QA cycles by **75%** (from 30 days to 7 days).
+- Engineered **RAG pipelines** using dense embeddings, **pgvector** semantic search, and dynamic context pruning so agents retrieve and reason accurately across thousands of enterprise files.
+- Built asynchronous, multi-tenant backend services in **Python/FastAPI** with concurrency controls for distributed event-driven orchestration and real-time data streaming.
+- Designed normalized **PostgreSQL** schemas across 4 core microservices with transactional inbox/outbox guarantees, and implemented **Redis TTL caching** to cut duplicate database calls by **38%** and lower API p95 latency.
+- Leveraged Claude Code, Cursor, and GitHub Copilot to accelerate API feature delivery and automated **Pytest** suites, maintaining **90%+ code coverage** across core modules.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Software Engineer Intern — HashedIn by Deloitte
+*Bengaluru, India · Oct 2025 – Dec 2025 · Converted to Full-Time*
+
+- Completed intensive full-stack and AI engineering bootcamp, building production-grade REST APIs using FastAPI, Spring Boot, Java, LangChain, LangGraph, and Docker on Linux.
+- Co-built a multi-agent AI research assistant with 3 interns using FastAPI, LangChain, and LangGraph, delivering weekly milestones via Agile sprints and senior code reviews.
+
+### Software Engineer Intern — Telaverge Communications
+*Bengaluru, India · Dec 2024 – Jun 2025*
+
+- Developed and validated backend REST APIs and diagnostic utilities for Linux telecom network tools, and automated 10 recurring operational workflows using Python and Bash to eliminate manual effort.
+
+---
+
+## 🚀 Projects
+
+### [AI Workflow Platform](https://github.com/ShriNarayanPandey01/Ai_Workflow)
+`Java (Spring Boot)` `Python` `RabbitMQ` `PostgreSQL` `MinIO` `Docker`
+
+A distributed DAG workflow engine that coordinates multi-step AI and data pipelines with visual tracking and failure recovery.
+
+- Built a **Spring Boot gateway** that dispatches jobs to **Python async workers** via RabbitMQ with saved checkpoints and automatic retries.
+- Designed PostgreSQL schemas with transactional **outbox/inbox guarantees**, MinIO artifact storage, log secret masking, and a React Flow status view.
+
+### [BYOShell](https://github.com/ShriNarayanPandey01/codecrafters-shell-rust)
+`Rust` `AST Parsing` `Concurrency` `Signal Handling`
+
+A custom Unix command-line shell built from scratch in Rust supporting command pipelines and background jobs.
+
+- Wrote a command parser and execution engine supporting piped commands, file redirection (`<`, `>`, `>>`, `2>`), and environment variables.
+- Added foreground/background job controls (`fg`, `bg`, `jobs`) and OS signal handling (`Ctrl+C`, `Ctrl+Z`).
+
+### [codecrafters-kafka-java](https://github.com/ShriNarayanPandey01/codecrafters-kafka-java)
+`Java` `Kafka Wire Protocol` `TCP Sockets` `Threads`
+
+A toy Kafka broker built from scratch in Java for the CodeCrafters "Build Your Own Kafka" challenge.
+
+- Implemented Kafka wire protocol encoding/decoding for requests such as `APIVersions` and `Fetch`.
+- Built the network layer using TCP sockets and a separate thread per client to read and respond to requests.
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Science (AI & ML)** — Pranveer Singh Institute of Technology, Kanpur
+*2025 · CGPA: 7.5/10*
+
+---
+
+## 🏆 Achievements
+
+- **[CodeChef 1750+ rating](https://www.codechef.com/users/captionharsh)**
+- **800+ DSA problems** solved on LeetCode and CodeChef
+- **Ranked 88 among 50,000+ teams** in Amazon ML Challenge 2024
+
+---
+
+<p align="center">
+  <a href="https://shrinarayanpandey01.github.io">🌐 Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shrinarayanpandey01">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ShriNarayanPandey01">GitHub</a> &nbsp;·&nbsp;
+  <a href="mailto:shrinarayanp03@gmail.com">shrinarayanp03@gmail.com</a>
+</p>
