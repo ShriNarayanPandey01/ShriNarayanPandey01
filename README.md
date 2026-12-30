@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shrinarayanpandey01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/ShriNarayanPandey01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://shrinarayanpandey01.github.io"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio-project-sand-ten.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://leetcode.com/u/Shri_Narayan_Pandey/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.codechef.com/users/captionharsh"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
   <a href="mailto:shrinarayanp03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -107,7 +107,7 @@ A toy Kafka broker built from scratch in Java for the CodeCrafters "Build Your O
 ---
 
 <p align="center">
-  <a href="https://shrinarayanpandey01.github.io">🌐 Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://portfolio-project-sand-ten.vercel.app">🌐 Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/shrinarayanpandey01">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/ShriNarayanPandey01">GitHub</a> &nbsp;·&nbsp;
   <a href="mailto:shrinarayanp03@gmail.com">shrinarayanp03@gmail.com</a>
